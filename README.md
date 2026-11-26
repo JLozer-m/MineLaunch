@@ -1,12 +1,27 @@
-<<<<<<< HEAD
-# Tauri + React + Typescript
-
-This template should help get you started developing with Tauri, React and Typescript in Vite.
-
-## Recommended IDE Setup
-
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
-=======
 # MineLaunch
-minecraft serv manager
->>>>>>> b4085a554726eaddbad435faa6bc718f9d188a89
+
+**MineLaunch** est une application de bureau pour créer et gérer ses serveurs Minecraft en local, et y jouer avec ses amis, sans passer par des services comme Aternos.
+
+## Objectif
+
+Permettre à n'importe qui de monter son propre serveur Minecraft facilement :
+
+- créer et gérer ses serveurs en local
+- inviter ses amis à jouer, sans configuration réseau compliquée (VPN intégré envisagé)
+- gérer les mods et plugins depuis l'application
+
+## Fonctionnalités
+
+> En cours de développement.
+
+- [ ] Création de serveurs
+- [ ] Gestion des serveurs (démarrage, arrêt, console)
+- [ ] Gestion des mods
+- [ ] VPN intégré pour rejoindre un serveur entre amis
+
+## Technologies utilisées
+
+- [Tauri](https://tauri.app/) (Rust)
+- [React](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Vite](https://vitejs.dev/)
